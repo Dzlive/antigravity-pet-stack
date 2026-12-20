@@ -1,0 +1,14 @@
+{
+  "name": "antigravity-pet-stack",
+  "version": "0.3.0",
+  "private": true,
+  "license": "GPL-3.0-only",
+  "description": "反重力 · 叠叠乐 | A macOS startup animation and optional pixel companions for Antigravity",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node tests/check.cjs",
+    "smoke": "node tests/smoke.cjs",
+    "release": "node build.cjs && node tests/check.cjs && python3 tools/package.py"
+  }
+}
