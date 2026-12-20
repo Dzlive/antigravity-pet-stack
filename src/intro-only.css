@@ -1,0 +1,7 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
+:host{all:initial;color-scheme:dark;font:14px system-ui;color:#eff3ff}
+*{box-sizing:border-box}button{cursor:pointer;color:inherit;font:inherit;border:0;background:none}button:hover{color:white}
+main{display:grid;min-height:100svh;align-content:center;justify-items:center;background:radial-gradient(ellipse at 50% 41%,#152544 0%,#0b1323 37%,#05070d 79%)}
+h1{font-size:clamp(32px,4.3vw,55px);font-weight:460;letter-spacing:-.045em;margin:24px 0 32px}
+.star{width:84px;height:84px;background:linear-gradient(45deg,#70a3ff,#cfeaff 58%,#fbcb90);clip-path:polygon(50% 0,58% 25%,65% 35%,75% 42%,100% 50%,75% 58%,65% 65%,58% 75%,50% 100%,42% 75%,35% 65%,25% 58%,0 50%,25% 42%,35% 35%,42% 25%)}
+#replay{border:1px solid #9db1dc55;padding:11px 21px;border-radius:40px;letter-spacing:.02em;background:#ffffff09}#replay:hover{background:#ffffff18}

@@ -1,0 +1,3 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
+aside{position:fixed;inset:0;z-index:2147483646;background:#080c15;opacity:0;pointer-events:none;transition:opacity .4s}aside canvas{width:100%;height:100%}#audio,#skip{position:absolute;right:22px;top:22px;padding:5px 11px;border:1px solid #ffffff22;border-radius:26px;font:12px system-ui;color:#b4c4da}
+#audio{right:117px}aside[style*="opacity: 0"] button{visibility:hidden}
