@@ -1,0 +1,29 @@
+name: 使用问题
+description: 报告启动、显示、宠物交互或草稿写入故障
+title: "[问题] "
+body:
+  - type: markdown
+    attributes:
+      value: 请勿粘贴 API 密钥、真实对话、调试地址或完整日志。安全问题请按 SECURITY.md 中的方式私下报告。
+  - type: dropdown
+    id: edition
+    attributes:
+      label: 使用的版本
+      options:
+        - 开场版
+        - 开场和宠物版
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 插件版本、系统版本、客户端或浏览器版本
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤、预期与实际结果
+      description: 请注明使用离线预览、启动脚本或其他入口，以及是否安装了主题。
+    validations:
+      required: true

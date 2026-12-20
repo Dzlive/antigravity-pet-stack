@@ -1,0 +1,24 @@
+name: 署名与来源
+description: 补充遗漏的作品，纠正作者署名、许可或参考关系
+title: "[署名] "
+body:
+  - type: markdown
+    attributes:
+      value: 谢谢帮忙完善致谢。请使用作者公开的作品页或仓库，避免上传私人文件、聊天记录和未获准分享的素材。
+  - type: input
+    id: work
+    attributes:
+      label: 作品名称和作者希望使用的署名
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 公开的原作或许可链接
+  - type: textarea
+    id: detail
+    attributes:
+      label: 对应的设计与建议更正
+      description: 请写明涉及开场、宠物造型、拖放交互或哪一段代码，以及需要补充的内容。
+    validations:
+      required: true
